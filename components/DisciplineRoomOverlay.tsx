@@ -110,7 +110,7 @@ export function DisciplineRoomOverlay({
             </button>
 
             <span className="hidden rounded-full border border-accent-cyan/35 bg-accent-cyan/10 px-3 py-1 font-mono text-[10px] font-semibold uppercase tracking-wider text-accent-cyan sm:inline-block">
-              ROOM {activeDoorMeta.doorIndex} // {activeDoorMeta.plaque}
+              ROOM {activeDoorMeta.doorIndex} {"//"} {activeDoorMeta.plaque}
             </span>
           </div>
 
@@ -156,7 +156,7 @@ export function DisciplineRoomOverlay({
         >
           <div className="lg:col-span-7">
             <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-accent-cyan">
-              ROOM {activeDoorMeta.doorIndex} // {activeDoorMeta.plaque} ·{" "}
+              ROOM {activeDoorMeta.doorIndex} {"//"} {activeDoorMeta.plaque} ·{" "}
               {activeService.turnaround}
             </span>
             <h2 className="mt-2 font-serif text-4xl font-normal tracking-tight text-ink-primary sm:text-5xl">
