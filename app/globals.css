@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+html.light {
+  color-scheme: light;
+
+  /* Warm Stone & Alabaster Studio Daylight */
+  --bg-canvas: 234 229 223; /* #EAE5DF */
+  --bg-card: 249 246 241; /* #F9F6F1 */
+  --bg-elevated: 244 240 234; /* #F4F0EA */
+  --border-hairline: 214 207 197; /* #D6CFC5 */
+  --ink-primary: 24 24 22; /* #181816 */
+  --ink-secondary: 87 83 78; /* #57534E */
+  --ink-muted: 120 113 108; /* #78716C */
+  --accent-primary: 63 74 60; /* #3F4A3C muted forest-olive */
+  --accent-brass: 148 112 58; /* #94703A warm brass */
+  --accent-contrast: 250 248 244; /* #FAF8F4 */
+  --grid-line: rgba(24, 24, 22, 0.04);
+  --shadow-card: 0 18px 40px -22px rgba(24, 24, 22, 0.16);
+  --studio-wall-glow: radial-gradient(
+    ellipse 75% 55% at 50% 15%,
+    rgba(255, 252, 246, 0.85),
+    rgba(234, 229, 223, 0.4) 60%,
+    transparent 100%
+  );
+  --scrollbar-thumb: #cbc3b8;
+  --scrollbar-thumb-hover: #a89f92;
+}
+
+html.dark {
+  color-scheme: dark;
+
+  /* Nocturne Charcoal Studio */
+  --bg-canvas: 17 17 16; /* #111110 */
+  --bg-card: 24 24 22; /* #181816 */
+  --bg-elevated: 31 31 28; /* #1F1F1C */
+  --border-hairline: 42 41 37; /* #2A2925 */
+  --ink-primary: 243 239 230; /* #F3EFE6 */
+  --ink-secondary: 168 162 158; /* #A8A29E */
+  --ink-muted: 120 113 108; /* #78716C */
+  --accent-primary: 163 177 138; /* #A3B18A soft sage */
+  --accent-brass: 212 175 55; /* #D4AF37 brushed gold */
+  --accent-contrast: 17 17 16; /* #111110 */
+  --grid-line: rgba(243, 239, 230, 0.035);
+  --shadow-card: 0 22px 46px -20px rgba(0, 0, 0, 0.65);
+  --studio-wall-glow: radial-gradient(
+    ellipse 75% 55% at 50% 15%,
+    rgba(255, 244, 222, 0.06),
+    rgba(17, 17, 16, 0.2) 60%,
+    transparent 100%
+  );
+  --scrollbar-thumb: #2b2a26;
+  --scrollbar-thumb-hover: #3e3c36;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: rgb(var(--bg-canvas));
+  color: rgb(var(--ink-primary));
+}
+
+body {
+  background-color: rgb(var(--bg-canvas));
+  color: rgb(var(--ink-primary));
+  overflow-x: hidden;
+  transition:
+    background-color 280ms ease,
+    color 280ms ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgb(var(--accent-primary) / 0.2);
+  color: rgb(var(--ink-primary));
+}
+
+/* Studio Wall Lighting */
+.bg-studio-light {
+  background-image: var(--studio-wall-glow);
+}
+
+/* Subtle archival linen dots */
+.bg-archival-linen {
+  background-size: 28px 28px;
+  background-image: radial-gradient(var(--grid-line) 1px, transparent 1px);
+}
+
+/* Fluted Wood Panel & Brushed Brass for Architectural Doors */
+.door-fluted-surface {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.05) 0px,
+    rgba(255, 255, 255, 0.05) 2px,
+    rgba(0, 0, 0, 0.14) 2px,
+    rgba(0, 0, 0, 0.14) 10px
+  );
+}
+
+.brass-plaque {
+  background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 48%, #aa822c 100%);
+}
+
+/* 3D Transform Helpers */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(var(--bg-canvas));
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
