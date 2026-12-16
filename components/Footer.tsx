@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React from "react";
 import { ArrowRight, ArrowUp, Github, Linkedin, Mail } from "lucide-react";

@@ -1,4 +1,4 @@
-export interface SkillStat {
+﻿export interface SkillStat {
   label: string;
   value: number;
   tag: string;
@@ -71,7 +71,7 @@ export const PORTFOLIO_PROFILE = {
   availability: "Available for work • Remote-first",
   city: "India · Remote-First",
   email: "shauryahp77@gmail.com",
-  githubUrl: "",
+  githubUrl: "https://github.com/shaurya-097",
   linkedinUrl: "https://www.linkedin.com/in/shaurya-prajapati-021ab341b",
   introReelUrl: "/intro-reel.mp4",
   education:
@@ -257,7 +257,7 @@ export const FEATURED_PROJECTS: CaseStudyProject[] = [
       "Vercel",
     ],
     liveUrl: "https://moodify-ai-music-pink.vercel.app",
-    githubUrl: "",
+    githubUrl: "https://github.com/shaurya-097",
     previewType: "gps",
     metrics: [
       { label: "AI Vision", value: "7 Moods Live" },
@@ -299,7 +299,7 @@ export const FEATURED_PROJECTS: CaseStudyProject[] = [
       "Vercel",
     ],
     liveUrl: "https://atelier-voyage-ai.vercel.app",
-    githubUrl: "",
+    githubUrl: "https://github.com/shaurya-097",
     previewType: "saas",
     metrics: [
       { label: "AI Engine", value: "Gemini API" },
@@ -340,7 +340,7 @@ export const FEATURED_PROJECTS: CaseStudyProject[] = [
       "Vercel",
     ],
     liveUrl: "https://ramdev-tours-travels.vercel.app",
-    githubUrl: "",
+    githubUrl: "https://github.com/shaurya-097",
     previewType: "ecommerce",
     metrics: [
       { label: "Backend", value: "Supabase" },
@@ -379,7 +379,7 @@ export const FEATURED_PROJECTS: CaseStudyProject[] = [
       "Brand Typography",
     ],
     liveUrl: "https://flying-lemur-glvzht.my.canva.site/",
-    githubUrl: "",
+    githubUrl: "https://github.com/shaurya-097",
     previewType: "ecommerce",
     metrics: [
       { label: "Platform", value: "Canva Web" },
@@ -412,7 +412,7 @@ export const FEATURED_PROJECTS: CaseStudyProject[] = [
       "9:16 vertical Shorts funnel paired with WhatsApp community & pinned-comment distribution.",
     tech: ["9:16 Motion", "Shorts Funnel", "WhatsApp Growth", "Creative Hooks"],
     liveUrl: "",
-    githubUrl: "",
+    githubUrl: "https://github.com/shaurya-097",
     previewType: "ecommerce",
     metrics: [
       { label: "Format", value: "9:16 Vertical" },
@@ -445,7 +445,7 @@ export const FEATURED_PROJECTS: CaseStudyProject[] = [
       "Editorial social carousels, studio device mockups & launch creative suite for digital products.",
     tech: ["Figma", "Device Mockups", "Social Carousels", "Art Direction"],
     liveUrl: "",
-    githubUrl: "",
+    githubUrl: "https://github.com/shaurya-097",
     previewType: "ecommerce",
     metrics: [
       { label: "Deliverables", value: "Carousels + Kits" },
@@ -488,7 +488,7 @@ export const FEATURED_PROJECTS: CaseStudyProject[] = [
       "TP4056 + 5V Boost",
     ],
     liveUrl: "",
-    githubUrl: "",
+    githubUrl: "https://github.com/shaurya-097",
     previewType: "gps",
     metrics: [
       { label: "MCU", value: "ESP32-C3" },
@@ -522,7 +522,7 @@ export const FEATURED_PROJECTS: CaseStudyProject[] = [
       "Low-power cellular packet parser and realtime telemetry ingestion pipeline connecting wearable hardware to live map clients.",
     tech: ["Embedded C++", "AT Commands", "Supabase Realtime", "JSON Telemetry"],
     liveUrl: "",
-    githubUrl: "",
+    githubUrl: "https://github.com/shaurya-097",
     previewType: "gps",
     metrics: [
       { label: "Uplink", value: "4G Cellular" },
@@ -562,7 +562,7 @@ export const FEATURED_PROJECTS: CaseStudyProject[] = [
       "Feature Planning",
     ],
     liveUrl: "",
-    githubUrl: "",
+    githubUrl: "https://github.com/shaurya-097",
     previewType: "saas",
     metrics: [
       { label: "Stage", value: "Planning Only" },
@@ -601,7 +601,7 @@ export const FEATURED_PROJECTS: CaseStudyProject[] = [
       "R&D",
     ],
     liveUrl: "",
-    githubUrl: "",
+    githubUrl: "https://github.com/shaurya-097",
     previewType: "ecommerce",
     metrics: [
       { label: "Scale", value: "15 Kingdoms" },
