@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import {
   Cormorant_Garamond,
   JetBrains_Mono,
@@ -32,6 +32,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://shaurya-prajapati-six.vercel.app"),
   title: "Shaurya Prajapati — AI Product Builder & Product Designer",
   description:
     "AI Product Builder & Product Designer blending creative direction, problem solving, AI-assisted development, digital marketing, and product analysis.",
@@ -44,6 +45,17 @@ export const metadata: Metadata = {
     "Product Analysis",
     "Portfolio",
   ],
+  openGraph: {
+    title: "Shaurya Prajapati — AI Product Builder & Product Designer",
+    description:
+      "AI Product Builder & Product Designer blending creative direction, problem solving, AI-assisted development, digital marketing, and product analysis.",
+    url: "https://shaurya-prajapati-six.vercel.app",
+    siteName: "Shaurya Prajapati",
+    type: "website",
+  },
+  verification: {
+    google: "ZtlK9PwkIESH9DOjAUnxkf9SFBNV32R2zu3siJrTCGo",
+  },
 };
 
 const themeInitScript = `
